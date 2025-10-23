@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test: read name</title>
+<body style="font-family:system-ui;padding:1rem">
+  <h1>Reading saved name…</h1>
+  <p id="out">No name found in localStorage.</p>
+  <button onclick="localStorage.removeItem('engino_reader_name');location.reload()">Clear & reload</button>
+<script>
+  const n = localStorage.getItem('engino_reader_name');
+  out.textContent = n ? `Hi again, ${n}!` : 'No name found in localStorage.';
+</script>
+</body>
+</html>
